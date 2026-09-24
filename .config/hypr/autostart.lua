@@ -4,8 +4,6 @@
 --  It follows the conventions described on the Hyprland wiki.
 -- ──────────────────────────────────────────────────────────────────────
 
-require("shell")
-
 hl.on("hyprland.start", function()
     -- Environment for xdg-desktop-portal-hyprland
     hl.exec_cmd(
