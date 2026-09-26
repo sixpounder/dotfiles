@@ -4,6 +4,9 @@
 --  It follows the conventions described on the Hyprland wiki.
 -- ──────────────────────────────────────────────────────────────────────
 
+local noctalia_plugins = require("noctalia.plugins")
+local noctalia = require("noctalia.system")
+
 hl.on("hyprland.start", function()
     -- Environment for xdg-desktop-portal-hyprland
     hl.exec_cmd(
@@ -16,7 +19,7 @@ hl.on("hyprland.start", function()
     -- Once it is there, this should be enabled conditionally if the polkit plugin is
     -- not installed.
 
-    if not require("noctalia.plugins").has_plugin("polkit") then
+    if not noctalia_plugins.has_plugin("polkit") then
         -- Pick one
         hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
         -- hl.exec_cmd("/usr/lib/hyprpolkitagent/hyprpolkitagent")   -- optional
@@ -45,7 +48,11 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("/usr/lib/geoclue-2.0/demos/agent")
 
     -- Load hyprsunset (dynamic colour temperature)
-    hl.exec_cmd("hyprsunset")
+    -- Comment this out when using noctalia night light plugin
+    local nlenabled, err = noctalia.nightlight_enabled()
+    if nlenabled == nil then
+        hl.exec_cmd("hyprsunset")
+    end
 
     -- Forward Bluetooth media keys to MPRIS
     hl.exec_cmd("mpris-proxy")
