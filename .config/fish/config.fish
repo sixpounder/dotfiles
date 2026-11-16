@@ -43,3 +43,8 @@ if status is-interactive
     # Custom fish config
     source ~/.config/caelestia/user-config.fish 2> /dev/null
 end
+
+# Added by LM Studio CLI (lms)
+set -gx PATH $PATH /home/sixpounder/.lmstudio/bin
+# End of LM Studio CLI section
+

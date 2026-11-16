@@ -51,7 +51,7 @@ CursorTheme = "Bibata-Modern-Ice"
 CursorSize = 24
 -- CursorTheme = rose-pine-hyprcursor
 -- CursorSize = 32
-IconTheme = "Gruvbox-Plus-Dark"
+IconTheme = "Papirus-Dark"
 
 
 -- ------ Keybinds ------

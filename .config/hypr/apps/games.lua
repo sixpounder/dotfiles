@@ -1,0 +1,8 @@
+-- hl.window_rule({
+--     match            = { class = "(endfield|platformprocess)\\.exe", title = "UIPlatform" },
+--     float            = true,
+--     suppress_event   = "fullscreen",
+--     no_initial_focus = true,
+--     size             = "monitor_w monitor_h",
+--     move             = "0 0",
+-- })

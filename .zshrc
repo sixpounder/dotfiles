@@ -150,3 +150,14 @@ eval "$(starship init zsh)"
 # ...or if you prefer, ohmyposh
 # eval "$(oh-my-posh init zsh --config $HOME/.config/ohmyposh/zen.toml)"
 
+
+# Vite+ bin (https://viteplus.dev)
+. "/home/sixpounder/.config/vite-plus/env"
+
+# opencode
+export PATH=/home/sixpounder/.opencode/bin:$PATH
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/home/sixpounder/.lmstudio/bin"
+# End of LM Studio CLI section
+
