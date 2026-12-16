@@ -54,10 +54,6 @@ hl.config({
     },
   },
 
-  cursor = {
-    no_warps = true
-  },
-
   animations = {
     enabled = true,
   },
@@ -94,8 +90,9 @@ hl.config({
   },
 
   cursor = {
-    hide_on_key_press = true,
+    hide_on_key_press = false,
     warp_on_change_workspace = 1,
+    warp_on_monitor_change = 1
   },
 
   binds = {

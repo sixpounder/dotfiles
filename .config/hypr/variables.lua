@@ -32,7 +32,7 @@ ShadowColour = "rgba($surfaced4)"
 
 -- Gaps
 WorkspaceGaps = 10
-WindowGapsIn = 6
+WindowGapsIn = 10
 WindowGapsOut = 12
 SingleWindowGapsOut = 20
 
@@ -41,7 +41,7 @@ WindowOpacity = 1.0
 WindowInactiveOpacity = 0.8
 WindowRounding = 8
 
-WindowBorderSize = 1 -- waiting for noctalia integration for lua
+WindowBorderSize = 2 -- waiting for noctalia integration for lua
 ActiveWindowBorderColour = "rgba($primarye6)"
 InactiveWindowBorderColour = "rgba($onSurfaceVariant11)"
 
